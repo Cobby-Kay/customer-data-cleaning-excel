@@ -37,7 +37,7 @@ A raw customer database export (569 rows, 11 columns) with typical real-world da
 Microsoft Excel: TRIM, PROPER, Find & Replace, Text to Columns, Remove Duplicates, Data Validation
 
 ## Files
-- Screenshots: before and after, change log
+- Screenshots: before and after, readme
 - **The full workbook (raw data, cleaned data and change log) is available upon request.**
 
 ## Contact
