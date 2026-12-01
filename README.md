@@ -40,5 +40,14 @@ Microsoft Excel: TRIM, PROPER, Find & Replace, Text to Columns, Remove Duplicate
 - Screenshots: before and after, readme
 - **The full workbook (raw data, cleaned data and change log) is available upon request.**
 
+## Screenshots
+
+### Raw data (before)
+![Raw data before cleaning](screenshot/01-raw-data-before.png)
+
+### Cleaned data (after)
+![Cleaned data after](screenshot/02-cleaned-data-after.png)
+
+
 ## Contact
 Appiah Samuel | appiahsamuelcobby34@gmail.com | www.linkedin.com/in/samuel-appiah-
